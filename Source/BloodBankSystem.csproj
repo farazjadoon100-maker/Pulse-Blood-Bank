@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+   <OutputType>WinExe</OutputType>
+   <TargetFramework>net8.0-windows</TargetFramework>
+   <UseWindowsForms>true</UseWindowsForms>
+   <EnableWindowsTargeting>true</EnableWindowsTargeting>
+   <ApplicationHighDpiMode>DpiUnaware</ApplicationHighDpiMode>
+   <ApplicationIcon>Resources\Icons\Pulse.ico</ApplicationIcon>
+   <DefaultItemExcludes>$(DefaultItemExcludes);Checks/**;Windows-x64/**;Packages/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+   <PackageReference Include="MySql.Data" Version="26.10.0" />
+   <Content Include="Resources\Logos\Pulse.png;Resources\Icons\Pulse.ico"
+            CopyToOutputDirectory="PreserveNewest"
+            CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+   <Content Include="Database.config" Condition="Exists('Database.config')"
+            CopyToOutputDirectory="PreserveNewest"
+            CopyToPublishDirectory="Never" />
+   <Compile Update="Forms\*Form.cs"><SubType>Form</SubType></Compile>
+  </ItemGroup>
+</Project>

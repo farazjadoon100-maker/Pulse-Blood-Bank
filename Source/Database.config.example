@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy to Database.config, then enter local settings inside the database element.
+     Keep private credentials out of source control. -->
+<database></database>
