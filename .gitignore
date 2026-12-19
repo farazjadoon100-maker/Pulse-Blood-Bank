@@ -1,0 +1,29 @@
+# Local connection settings, including accidental double extensions
+[Dd]atabase.[Cc]onfig*
+![Dd]atabase.config.example
+*_[Dd]atabase.[Cc]onfig*
+.env
+.env.*
+*.local
+*.pubxml*
+*.pfx
+*.pem
+*.key
+
+# Visual Studio and .NET
+.vs/
+.vscode/
+.idea/
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+TestResults/
+*.user
+*.suo
+*.cache
+*.log
+*.nupkg
+artifacts/
+*.zip
+Thumbs.db
+.DS_Store
